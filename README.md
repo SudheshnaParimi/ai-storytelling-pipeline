@@ -35,24 +35,12 @@ automated storytelling pipeline.
 | Jupyter Notebook | Development and demonstration |
 | python-dotenv | Environment variable management |
 
-## Installation
-
-Install the required dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Create a `.env` file using `.env.example` and
-configure your IBM watsonx.ai credentials.
-
-Open `storytelling.ipynb` and execute the cells.
 
 ## How It Works
 
 1. The user provides a topic.
 2. A structured prompt is constructed.
-3. The Mistral LLM generates an educational story.
+3. The Mistral LLM generates a story.
 4. The generated text is passed to gTTS.
 5. The audio is generated and saved as an MP3 file.
 
