@@ -12,7 +12,7 @@ automated storytelling pipeline.
 
 ## Pipeline Architecture
 
-![TTS Project Pipeline.png](TTS Project Pipeline.png)
+[TTS Project Pipeline.png](TTS Project Pipeline.png)
 
 ## Features
 
